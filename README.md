@@ -11,17 +11,17 @@ I am a Backend Developer focused on building secure, high-performance systems an
 
 ### 🚀 My Featured Enterprise Projects
 
-#### 1. [Subhams Secure Print Agent](agent.subhamsnetworks.in)
+#### 1. [Subhams Secure Print Agent](https://agent.subhamsnetworks.in/)
 A highly secure, real-time cloud printing management system.
 * **Architecture:** Node.js, Express, MongoDB, React
 * **Key Features:** Zero-latency queue management via WebSockets (Socket.io), custom hardware fingerprinting for device authentication, and RAM-only "Blind Preview" document processing.
 
-#### 2. [Subhams Hub](hub.subhamsnetworks.in)
+#### 2. [Subhams Hub](https://hub.subhamsnetworks.in/)
 A scalable backend infrastructure for multi-vendor inventory and routing.
 * **Architecture:** Node.js, Express, MongoDB
 * **Key Features:** Complex MongoDB schemas, secure JWT authentication, and RESTful API deployment via Render.
 
-#### 3. [Subhams PMMS (Personal Money Management System)](pmms.subhamsnetworks.in)
+#### 3. [Subhams PMMS (Personal Money Management System)](https://pmms.subhamsnetworks.in/)
 A comprehensive full-stack platform designed for secure, real-time personal financial tracking.
 * **Architecture:** React.js, Node.js, Express, MongoDB
 * **Key Features:** Secure transaction processing, dynamic expense data visualization, and optimized RESTful APIs for rapid financial data retrieval.
